@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Validator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    
+    <div class="input-group">
+        <input type="password" id="password" placeholder="Enter Secret Password">
+        <span id="toggleBtn">👁️</span>
+    </div>
+    
+    <div class="strength-bar">
+        <div id="meter"></div>
+    </div>
+    
+    <p id="message">Security Level: Waiting...</p>
+    
+    <ul class="hints">
+        <li id="length">At least 8 characters</li>
+        <li id="upper">Uppercase & Lowercase</li>
+        <li id="number">At least one number</li>
+        <li id="special">Special character (@,$,#)</li>
+    </ul>
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
